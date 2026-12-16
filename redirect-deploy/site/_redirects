@@ -1,0 +1,18 @@
+# Welcome Home Pet moved to https://yourpetshealthlog.com/welcome-home/
+/                 https://yourpetshealthlog.com/welcome-home/   301!
+/index.html       https://yourpetshealthlog.com/welcome-home/   301!
+/about            https://yourpetshealthlog.com/welcome-home/about   301!
+/about.html       https://yourpetshealthlog.com/welcome-home/about.html   301!
+/contact          https://yourpetshealthlog.com/welcome-home/contact   301!
+/contact.html     https://yourpetshealthlog.com/welcome-home/contact.html   301!
+/accessibility    https://yourpetshealthlog.com/welcome-home/accessibility   301!
+/accessibility.html https://yourpetshealthlog.com/welcome-home/accessibility.html 301!
+/privacy          https://yourpetshealthlog.com/welcome-home/privacy   301!
+/privacy.html     https://yourpetshealthlog.com/welcome-home/privacy.html   301!
+/terms            https://yourpetshealthlog.com/welcome-home/terms   301!
+/terms.html       https://yourpetshealthlog.com/welcome-home/terms.html   301!
+/thanks           https://yourpetshealthlog.com/welcome-home/thanks   301!
+/thanks.html      https://yourpetshealthlog.com/welcome-home/thanks.html   301!
+/robots.txt      https://yourpetshealthlog.com/robots.txt   301!
+/sitemap.xml     https://yourpetshealthlog.com/sitemap.xml   301!
+/*                https://yourpetshealthlog.com/welcome-home/:splat   301!
